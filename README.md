@@ -16,14 +16,24 @@ Tratamento básico de erros em requisições
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Gabriela Pinheiro Pierazolli
+- Matricula: 913548
 
 ## Prints do trabalho
 
 <<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+[!Cards](images/card.png)
 
 <<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+[!Detalhe](images/detalhes.png)
 
 <<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+[!Console](images/console.png)
 
+## Endpoint utilizado
+
+Foi utilizado o endpoint de filmes populares da API do TMDB: ```txt , /movie/popular
+
+## Descrição
+
+O projeto realiza requisições assíncronas utilizando a Fetch API para consumir dados da API do TMDB. Os dados recebidos em formato JSON são tratados no JavaScript e renderizados dinamicamente no DOM em formato de cards contendo imagem, título, nota, ano e descrição dos filmes. Também foi implementada uma funcionalidade de pesquisa por nome de filme, permitindo atualizar a listagem de forma dinâmica.
